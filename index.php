@@ -1,3 +1,3 @@
 <?php
 
-echo "<h1> Hi"
+echo "<h1> Hi";
